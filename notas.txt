@@ -4,6 +4,8 @@
  ya que me gusta mucho y me interesa saber como es, como se realizan estas cosas, como es su funcioamiento y el poder aprender muchas
  cosas y todo lo indispensable para lograr ser un gran FULL STACK.
 
+
+
  Actividad 1
  En esta Actividad inicie haciendo navegacion en la parte de la terminal buscando mi carpeta de My Course Full Stack,
  tambien haciendo que se active como un repositorio con git init y y hacer mi primer git commit y el git log para saber 
@@ -12,7 +14,11 @@
  Actividad 2
  Aqui realize un poco lo mismo ya que hice varios commit en donde era poner mi nombre y una descripcion sobre mi curso y cada
  que hacia una tenia que poner el git add . para ver que cambios guardara y ps el git commit para saber lo que se realizo tambien
- realize el git log --oneline que muestra todo lo que ha hecho un pero de forma compacta
+ realize el git log --oneline que muestra todo lo que ha hecho un pero de forma compacta.
 
  Actividad 3
+  En esta actividad lo que hice es como funciona el git status y lo que hace es que revisa que archivos han cambiado
+  y asi estaran pendientes a confirmar los cambios.
+
+ Actividad 4
  
