@@ -5,7 +5,8 @@
  cosas y todo lo indispensable para lograr ser un gran FULL STACK.
 
 
-
+ Git: control de versiones
+ 
  Actividad 1
  En esta Actividad inicie haciendo navegacion en la parte de la terminal buscando mi carpeta de My Course Full Stack,
  tambien haciendo que se active como un repositorio con git init y y hacer mi primer git commit y el git log para saber 
