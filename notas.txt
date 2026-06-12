@@ -3,3 +3,16 @@
  La razon o el porque quiero a prender a programar es la cual quiero tener un buen conocimiento de esta mundo de la programacion
  ya que me gusta mucho y me interesa saber como es, como se realizan estas cosas, como es su funcioamiento y el poder aprender muchas
  cosas y todo lo indispensable para lograr ser un gran FULL STACK.
+
+ Actividad 1
+ En esta Actividad inicie haciendo navegacion en la parte de la terminal buscando mi carpeta de My Course Full Stack,
+ tambien haciendo que se active como un repositorio con git init y y hacer mi primer git commit y el git log para saber 
+ y ver los commit que han hecho.
+
+ Actividad 2
+ Aqui realize un poco lo mismo ya que hice varios commit en donde era poner mi nombre y una descripcion sobre mi curso y cada
+ que hacia una tenia que poner el git add . para ver que cambios guardara y ps el git commit para saber lo que se realizo tambien
+ realize el git log --oneline que muestra todo lo que ha hecho un pero de forma compacta
+
+ Actividad 3
+ 
