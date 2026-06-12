@@ -21,4 +21,9 @@
   y asi estaran pendientes a confirmar los cambios.
 
  Actividad 4
+ Esta actividad que muy interesante la verdad es que hacemos o probamos de que sucede si mandamos el comando de git commiy solo
+ sin la descripcion bueno lo que pasa es que nos manda como otra pantalla o como un editor para puedes ahi agregar el mensaje de ese
+ commit siendo que primero le picamos al Esc para salir de modo insertar y asi ponemos el mensaje que queremos que ira en el commit
+ una vez ya puesto le volvemos a picar al Esc para asegurar que no estamso editando y abajo aparece que escribimos y pondremos 
+ :wq y presionar enter ya porque :wq pues write es (Guardar) y la q de quit es (salir).
  
