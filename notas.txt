@@ -28,3 +28,9 @@
  una vez ya puesto le volvemos a picar al Esc para asegurar que no estamso editando y abajo aparece que escribimos y pondremos 
  :wq y presionar enter ya porque :wq pues write es (Guardar) y la q de quit es (salir).
  
+ Github
+ 
+ Actividad 1
+ Esta actividad aprendimos que github es donde veremos nuestro codigo que todo aquello qeu subiremos al igual los comandos que se usan en el
+  y el como poder conectarlo a nuestro local por medio de un comando y con la URL de nuestro repositorio que hicimos de nuevo para esta curso
+  de Full Stack que continuamremos en el.
